@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>prosto_Mariya — Конструирование одежды и лекала</title>
+    <meta
+      name="description"
+      content="prosto_Mariya — разработка лекал, конструирование одежды, 3D-примерка моделей. Индивидуальные выкройки по вашим меркам."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header" id="header">
+      <div class="container header-inner">
+        <a href="#hero" class="logo">prosto_<span>Mariya</span></a>
+        <nav class="nav" id="nav">
+          <a href="#services">Услуги</a>
+          <a href="#gallery">Работы</a>
+          <a href="#process">Как работаем</a>
+          <a href="#pricing">Цены</a>
+          <a href="#faq">Вопросы</a>
+          <a href="#contact">Контакты</a>
+        </nav>
+        <a href="#contact" class="btn btn-sm">Заказать лекала</a>
+        <button class="burger" id="burger" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero" id="hero">
+      <div class="hero-top-banner">
+        <img class="hero-top-banner-bg" src="img/photo_2_2026-12-10_13-24-35.jpg" alt="">
+        <div class="hero-top-banner-overlay"></div>
+        <div class="hero-top-banner-content">
+          <h1>prosto_Mariya — лекала, созданные для вашей фигуры</h1>
+          <p class="hero-lead">Индивидуальная разработка лекал в электронном виде по вашим меркам. Точная посадка на любую фигуру — от майки до пальто.</p>
+          <div class="hero-top-banner-actions">
+            <a href="#contact" class="btn">Заказать лекала</a>
+            <a href="#gallery" class="btn btn-ghost">Смотреть работы</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+        <h2 class="section-title">Услуги</h2>
+        <p class="section-sub">
+          Полный цикл — от эскиза до готовых к раскрою лекал
+        </p>
+        <div class="cards">
+          <article class="card">
+            <div class="card-ico">✂️</div>
+            <h3>Индивидуальные лекала</h3>
+            <p>
+              Построение конструкции по вашим меркам с учётом особенностей
+              фигуры. Базовая основа и модельные расчленения.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-ico">📐</div>
+            <h3>Градация размеров</h3>
+            <p>
+              Разработка лекал на размерный ряд для небольшого производства — от
+              XS до 4XL с проверкой сопряжения срезов.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-ico">🧍‍♀️</div>
+            <h3>3D-примерка</h3>
+            <p>
+              Виртуальная посадка модели на цифровом манекене: увидите посадку,
+              заломы и баланс до того, как будет разрезана ткань.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-ico">🧵</div>
+            <h3>Технические эскизы</h3>
+            <p>
+              Описание модели, схема швов, спецификация деталей и материалов —
+              полный технический пакет для швеи или цеха.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-ico">🖨️</div>
+            <h3>Печать и плоттер</h3>
+            <p>
+              Вывод лекал в натуральную величину, печать на бумаге, комплектация
+              надсечками и надписями на деталях кроя.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-ico">🎓</div>
+            <h3>Обучение конструированию</h3>
+            <p>
+              Индивидуальные занятия: основы построения, работа в
+              CAD-программах, моделирование на конкретной вашей цели.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <h2 class="section-title">Работы</h2>
+        <p class="section-sub">Конструкции, лекала и 3D-визуализация моделей</p>
+        <div class="gallery" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <h2 class="section-title">Как проходит работа</h2>
+        <p class="section-sub">Четыре понятных шага</p>
+        <div class="steps">
+          <div class="step">
+            <span>01</span>
+            <h3>Заявка</h3>
+            <p>
+              Вы описываете модель, присылаете референсы и мерки. Обсуждаем
+              посадку и детали.
+            </p>
+          </div>
+          <div class="step">
+            <span>02</span>
+            <h3>Построение</h3>
+            <p>
+              Строю конструкцию в CAD-системе, формирую базовую основу и
+              модельные линии.
+            </p>
+          </div>
+          <div class="step">
+            <span>03</span>
+            <h3>3D-проверка</h3>
+            <p>
+              Примеряю модель на цифровом манекене, корректирую баланс, заломы и
+              прибавки.
+            </p>
+          </div>
+          <div class="step">
+            <span>04</span>
+            <h3>Выдача</h3>
+            <p>
+              Отправляю комплект лекал в PDF/DXF и техпакет. По желанию — печать
+              в бумаге.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <h2 class="section-title">Цены</h2>
+        <p class="section-sub">Разработка лекал в электронном виде</p>
+        <div class="pricing-note">
+          Градация лекал составляет <b>50% от стоимости</b> базового размера (за
+          каждый последующий размер)
+        </div>
+        <div class="pricing-table-wrap">
+          <table class="pricing-table">
+            <thead>
+              <tr>
+                <th>Наименование изделия</th>
+                <th>Базовый размер</th>
+                <th>Градация</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Майка, топ</td><td>от 700 грн</td><td>от 350 грн</td></tr>
+              <tr><td>Футболка</td><td>от 800 грн</td><td>от 400 грн</td></tr>
+              <tr><td>Свитшот, гольф, водолазка, рашгард</td><td>от 900 грн</td><td>от 450 грн</td></tr>
+              <tr><td>Брюки спортивные</td><td>от 800 грн</td><td>от 400 грн</td></tr>
+              <tr><td>Леггинсы, велосипедки, одежда для фитнеса</td><td>от 800 грн</td><td>от 400 грн</td></tr>
+              <tr><td>Худи, анораки, кофта, толстовка</td><td>от 1000 грн</td><td>от 500 грн</td></tr>
+              <tr><td>Платье, сарафан без подкладки</td><td>от 1000 грн</td><td>от 500 грн</td></tr>
+              <tr><td>Рубашка, блуза</td><td>от 1200 грн</td><td>от 600 грн</td></tr>
+              <tr><td>Платье на подкладке, модельное, вечернее</td><td>от 1500 грн</td><td>от 750 грн</td></tr>
+              <tr><td>Юбка, шорты, юбка-шорты</td><td>от 800 грн</td><td>от 400 грн</td></tr>
+              <tr><td>Бриджи, капри классика</td><td>от 1200 грн</td><td>от 600 грн</td></tr>
+              <tr><td>Брюки классические, джинсы, карго</td><td>от 1400 грн</td><td>от 700 грн</td></tr>
+              <tr><td>Жилет утеплённый</td><td>от 1600 грн</td><td>от 800 грн</td></tr>
+              <tr><td>Куртка на подкладке без утеплителя, ветровка</td><td>от 1600 грн</td><td>от 800 грн</td></tr>
+              <tr><td>Куртка на подкладке с утеплителем</td><td>от 2000 грн</td><td>от 1000 грн</td></tr>
+              <tr><td>Комбинезон утеплённый</td><td>от 2500 грн</td><td>от 1250 грн</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="pricing-subtitle">Другие изделия</h3>
+        <ul class="pricing-list">
+          <li>Тактическое снаряжение (плитоноска, бронежилет, РПС) — <b>оговаривается индивидуально</b></li>
+          <li>Рюкзак, барсетка — <b>оговаривается индивидуально</b></li>
+          <li>Сумка — <b>оговаривается индивидуально</b></li>
+        </ul>
+
+        <h3 class="pricing-subtitle">Дополнительные услуги</h3>
+        <ul class="pricing-list">
+          <li>Спецификация деталей + раскладка + расход материала — <b>1000 грн</b></li>
+          <li>Раскладка на ткани (с учётом рисунка, принта) — <b>100 грн</b></li>
+          <li>Просчёт расхода материала / наложение водяного знака (для продажи лекал в интернет-магазинах) — <b>100 грн</b></li>
+          <li>Табель мер (таблица размеров) — <b>от 500 грн</b></li>
+          <li>Эскиз — <b>от 600 грн</b></li>
+          <li>3D-визуализация лекал в среднем качестве (фото/видео) — <b>50% от базовой стоимости</b></li>
+          <li>3D-визуализация лекал в высоком качестве (рендер/фото/видео/анимация, показ на подиуме) — <b>100% от базовой стоимости</b></li>
+        </ul>
+
+        <h3 class="pricing-subtitle">Оцифровка лекал (перевод бумажных в электронные)</h3>
+        <ul class="pricing-list">
+          <li>Мелкие детали (манжеты, обтачки, клапаны, бейки) — <b>50 грн/деталь</b></li>
+          <li>Средние детали (полочка, спинка, рукав, капюшон) — <b>100 грн/деталь</b></li>
+          <li>Крупные и сложные по форме детали (штанина брюк, детали пальто) — <b>150 грн/деталь</b></li>
+          <li>Сканирование — <b>100 грн/скан</b> (формат А0)</li>
+        </ul>
+
+        <h3 class="pricing-subtitle">Печать</h3>
+        <div class="pricing-table-wrap">
+          <table class="pricing-table">
+            <thead><tr><th>Материал</th><th>Плотность</th><th>Цена</th></tr></thead>
+            <tbody>
+              <tr><td>Офсетная бумага</td><td>80 г/м²</td><td>40 грн/м.п.</td></tr>
+              <tr><td>Крафт</td><td>120 г/м²</td><td>60 грн/м.п.</td></tr>
+              <tr><td>Ватман</td><td>170 г/м²</td><td>100 грн/м.п.</td></tr>
+              <tr><td>Порезка</td><td>—</td><td>25 грн/м.п.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="pricing-note">Форматы для экспорта: PDF · PLT · DXF · CDR · TIF</p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container container-narrow">
+        <h2 class="section-title">Частые вопросы</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Что мне нужно прислать для начала работы?</summary>
+            <p>
+              Обхваты и мерки по вашему списку (пришлю инструкцию, как снять их
+              правильно), фото/эскиз модели и описание желаемой посадки.
+            </p>
+          </details>
+          <details>
+            <summary>В каком формате я получу лекала?</summary>
+            <p>
+              PDF в натуральную величину (для печати на плоттере или склейки
+              листов А4) и DXF для CAD. По запросу — бумажный комплект почтой.
+            </p>
+          </details>
+          <details>
+            <summary>Зачем нужна 3D-примерка?</summary>
+            <p>
+              Она показывает, как модель сядет на фигуре ещё до раскроя: баланс,
+              заломы, положение вытачек. Это экономит ткань и время.
+            </p>
+          </details>
+          <details>
+            <summary>Работаете ли вы с нестандартной фигурой?</summary>
+            <p>
+              Да, индивидуальное конструирование как раз про это: учитываю
+              перегибистость/ сутулость, асимметрию, особенности посадки.
+            </p>
+          </details>
+          <details>
+            <summary>Сколько занимает разработка?</summary>
+            <p>
+              Базовая основа — 1–2 дня, модельные лекала — 2–4 дня, размерный
+              ряд — по договорённости.
+            </p>
+          </details>
+          <details>
+            <summary>Можно ли заказать только консультацию?</summary>
+            <p>
+              Да. Разбор посадки готового изделия, помощь с вашей выкройкой или
+              урок в CAD — 1 500 ₽/час.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact">
+      <div class="contact-banner">
+        <img class="contact-banner-bg" src="img/photo_2_2026-12-10_13-24-35.jpg" alt="">
+        <div class="contact-banner-overlay"></div>
+        <div class="contact-banner-content container">
+          <h2 class="section-title">Обсудим вашу модель?</h2>
+          <p class="section-sub">Напишите в Telegram — отвечу в течение дня</p>
+          <ul class="contact-list">
+            <li>✈️ Telegram: <a href="https://t.me/pro_Max7686" target="_blank" rel="noopener">@pro_Max7686</a></li>
+            <li>📞 Телефон: <a href="tel:+380956912582">+380 95 691 25 82</a></li>
+          </ul>
+          <div class="contact-buttons">
+            <a href="https://t.me/pro_Max7686" target="_blank" rel="noopener" class="btn">Написать в Telegram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© 2026 prosto_Mariya — конструирование одежды</span>
+        <span>Лекала, выкройки, 3D-примерка</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
