@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prostomariya739.github.io/Website/sitemap.xml
